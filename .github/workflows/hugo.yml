@@ -28,7 +28,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.164.0'
           extended: true
 
       - name: Generate Kindle old-site list partial (pre-build)
