@@ -7,7 +7,7 @@ categories: ["火·AI"]
 tags: ["世界地图", "usaciv", "数据可视化", "文明"]
 ---
 
-世界地图上线了：[world.angelife.indevs.in](https://world.angelife.indevs.in/)
+世界地图上线了：[world.angelife.indevs.in](https://world.angelife.indevs.in/)，源码在 GitHub：[angelife/worldciv](https://github.com/angelife/worldciv)（MIT）
 
 它不是一张静态地图，而是一张可以一层层放大进去的地图：先看世界，再进一个国家，再看它的省份、城市、产业、历史和制度。
 
